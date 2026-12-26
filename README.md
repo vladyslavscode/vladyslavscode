@@ -25,3 +25,11 @@ I used responsive WebP images to bring the combined transfer size of three servi
 ## What I'm learning next
 
 My next focus is understanding how the browser, server, and database work together. I’m particularly interested in input validation and web application security.
+
+
+## Development tools
+
+- **Visual Studio Code** — code editing and debugging
+- **Git & GitHub** — version control and project documentation
+- **Chrome DevTools** — testing and performance analysis
+- **Netlify** — website deployment
