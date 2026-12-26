@@ -6,6 +6,10 @@ I like working on the details that make a site useful, from showing how an extra
 
 ## Featured project · KLARVIA
 
+[![KLARVIA — Responsive cleaning service website](https://raw.githubusercontent.com/vladyslavscode/klarvia/main/docs/preview.jpg)](https://github.com/vladyslavscode/klarvia)
+
+**[View project & source code →](https://github.com/vladyslavscode/klarvia)**
+
 **How much would it cost to clean a 165 m² apartment, including the windows and oven?**
 
 I built KLARVIA, a German-language concept site for a fictional cleaning business, to let visitors explore questions like this before requesting a quote.
